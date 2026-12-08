@@ -1,0 +1,7 @@
+<!doctype html><html xmlns:th="http://www.thymeleaf.org"><head th:replace="~{parts :: head}"></head><body data-word="Fizzbrain"><canvas id="liquid"></canvas><main>
+<div class="orb"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><img src="/logo.svg" alt="Fizzbrain" draggable="false"></div>
+<h1>Pop your brain open.</h1>
+<p th:if="${param.error}">Wrong username or password.</p><p th:if="${param.joined}">You're in. Log in below.</p><p th:if="${param.taken}">Pick another username (3–20 letters, numbers or _) and a password of 8+ characters.</p>
+<div class="card"><h2>Log in</h2><form class="row" th:action="@{/login}" method="post"><input name="username" placeholder="Username" required><input name="password" type="password" placeholder="Password" required><button class="hot">Log in</button></form></div>
+<div class="card"><h2>New here?</h2><form class="row" th:action="@{/register}" method="post"><input name="username" placeholder="Username" required><input name="password" type="password" placeholder="Password (8+)" minlength="8" required><button>Sign up</button></form></div>
+</main><script src="/fx.js"></script></body></html>

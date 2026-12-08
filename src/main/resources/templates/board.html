@@ -1,0 +1,4 @@
+<!doctype html><html xmlns:th="http://www.thymeleaf.org"><head th:replace="~{parts :: head}"></head><body data-word="Top 10"><canvas id="liquid"></canvas><nav th:replace="~{parts :: nav}"></nav><main><h1>Leaderboard</h1>
+<p th:if="${leaders.isEmpty()}">No scores yet. Take the first quiz.</p>
+<div class="card row" th:each="l, s : ${leaders}"><h2 th:text="'#' + ${s.count}"></h2><h2 th:text="${l[0]}"></h2><h2 th:text="${l[1]} + ' points'"></h2></div>
+</main><script src="/fx.js"></script></body></html>

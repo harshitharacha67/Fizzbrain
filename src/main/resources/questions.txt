@@ -1,0 +1,24 @@
+Code|Easy|M|Which keyword creates an object in Java?|new;make;class;this|new|new allocates an object and calls its constructor.
+Code|Easy|T|Python lists can be changed after creation.|True;False|True|Lists are mutable; tuples are not.
+Code|Medium|M|Average lookup time in a hash map?|O(1);O(n);O(log n);O(n²)|O(1)|Hashing jumps almost directly to the bucket.
+Code|Medium|F|A Java method that calls itself uses ____.||recursion|Recursion solves a problem through smaller copies of it.
+Code|Hard|M|Which structure drives breadth-first search?|Queue;Stack;Heap;Set|Queue|First in, first out visits nodes level by level.
+Code|Hard|T|Quicksort is always O(n log n).|True;False|False|Bad pivots push it to O(n²).
+Aptitude|Easy|F|20% of 150 is ____.||30|150 × 0.2 = 30.
+Aptitude|Easy|M|Next: 2, 4, 8, 16, ?|32;24;30;20|32|Each term doubles.
+Aptitude|Medium|M|A train covers 120 km in 1.5 hours. Speed in km/h?|80;90;60;180|80|Speed is distance divided by time.
+Aptitude|Medium|T|The average of 3, 6 and 9 is 6.|True;False|True|18 divided by 3 is 6.
+Aptitude|Hard|F|A does a job in 6 days, B in 3. Days together?||2|Rates add: 1/6 + 1/3 = 1/2 per day.
+Aptitude|Hard|M|Probability of two heads in two fair tosses?|1/4;1/2;1/3;3/4|1/4|1/2 × 1/2.
+Science|Easy|M|Which planet is known as the red planet?|Mars;Venus;Jupiter;Mercury|Mars|Iron oxide gives Mars its colour.
+Science|Easy|T|Sound travels through a vacuum.|True;False|False|Sound needs a medium.
+Science|Medium|F|The powerhouse of the cell is the ____.||mitochondria|Mitochondria produce most of the cell's ATP.
+Science|Medium|M|Chemical symbol for sodium?|Na;So;Sd;S|Na|From the Latin natrium.
+Science|Hard|M|SI unit of electric capacitance?|Farad;Henry;Tesla;Weber|Farad|One farad is one coulomb per volt.
+Science|Hard|T|Light takes about 8 minutes from Sun to Earth.|True;False|True|About 8 minutes 20 seconds.
+World|Easy|M|Capital of Japan?|Tokyo;Kyoto;Osaka;Seoul|Tokyo|Tokyo is the seat of government.
+World|Easy|T|The Nile is in Africa.|True;False|True|It flows north to the Mediterranean.
+World|Medium|F|India's national animal is the ____.||tiger|The Bengal tiger.
+World|Medium|M|Which is the largest ocean?|Pacific;Atlantic;Indian;Arctic|Pacific|It is larger than all land combined.
+World|Hard|M|Year the United Nations was founded?|1945;1919;1950;1939|1945|It was founded after the Second World War.
+World|Hard|T|Canberra is the capital of Australia.|True;False|True|It was chosen over Sydney and Melbourne.

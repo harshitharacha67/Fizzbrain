@@ -1,0 +1,9 @@
+<!doctype html><html xmlns:th="http://www.thymeleaf.org"><head th:replace="~{parts :: head}"></head><body th:attr="data-word=${category}"><canvas id="liquid"></canvas><main>
+<form id="quiz" th:action="@{/submit}" method="post" th:attr="data-left=${left}">
+<div class="row"><img src="/logo.svg" width="44" alt=""><h2 th:text="${category}"></h2><h2 id="time"></h2></div><progress max="100" value="0"></progress>
+<div class="card q" th:each="q, s : ${questions}"><h2 th:text="${s.count} + '. ' + ${q.text()}"></h2>
+<label class="opt" th:each="o : ${q.options()}"><input type="radio" th:name="'q' + ${q.id()}" th:value="${o}"> <span th:text="${o}"></span></label>
+<input type="text" th:if="${q.type() == 'F'}" th:name="'q' + ${q.id()}" placeholder="Type your answer" autocomplete="off"></div>
+<div class="row"><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button><button type="button" id="flag">Mark for review</button><button class="hot">Submit quiz</button></div>
+<div class="row pal" style="margin-top:20px"><button type="button" th:each="q, s : ${questions}" th:text="${s.count}"></button></div>
+</form></main><script src="/fx.js"></script></body></html>

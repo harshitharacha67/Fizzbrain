@@ -1,0 +1,11 @@
+<!doctype html><html xmlns:th="http://www.thymeleaf.org"><head th:replace="~{parts :: head}"></head><body><canvas id="liquid"></canvas><nav th:replace="~{parts :: nav}"></nav><main>
+<h1 th:text="'Hey ' + ${who}"></h1><p th:text="'Try ' + ${pick} + ' on ' + ${level} + ' next. Tap a flavour, stir the screen.'"></p>
+<div class="cans"><div th:each="c : ${categories}"><button type="button" class="can" th:classappend="${c == pick} ? 'on'" th:data-name="${c}" th:aria-label="${c}"></button><p align="center" th:text="${c}"></p></div></div>
+<form class="card row" th:action="@{/start}" method="post"><input id="category" name="category" th:value="${pick}" readonly aria-label="Category">
+<select name="diff" aria-label="Difficulty"><option>Mixed</option><option>Easy</option><option>Medium</option><option>Hard</option></select>
+<label><input type="checkbox" name="practice" value="true"> Practice mode</label><button class="hot">Start quiz</button></form>
+<div class="card row"><h2 th:text="${#lists.size(history)} + ' quizzes'"></h2><h2 th:text="${points} + ' points'"></h2><h2 th:text="${avg} + '% average'"></h2><h2 th:text="${best} + '% best'"></h2></div>
+<div class="card"><h2>Progress</h2><div class="row" style="align-items:flex-end;height:130px"><i th:each="p : ${graph}" th:style="'width:24px;background:#ff3d8b;border-radius:8px;height:' + ${p + 4} + 'px'" th:title="${p} + '%'"></i></div></div>
+<div class="card"><h2>Badges</h2><p th:if="${badges.isEmpty()}">Finish a quiz to earn your first.</p><div class="row"><span class="btn" th:each="b : ${badges}" th:text="${b}"></span></div></div>
+<div class="card"><h2>History</h2><p th:each="a : ${history}" th:text="${a.category} + ' (' + ${a.diff} + '): ' + ${a.percent} + '%, ' + ${a.points} + ' points'"></p></div>
+</main><script src="/fx.js"></script></body></html>

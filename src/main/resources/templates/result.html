@@ -1,0 +1,6 @@
+<!doctype html><html xmlns:th="http://www.thymeleaf.org"><head th:replace="~{parts :: head}"></head><body data-word="Done"><canvas id="liquid"></canvas><nav th:replace="~{parts :: nav}"></nav><main>
+<h1 th:text="${a.percent >= 50} ? 'You passed!' : 'Not yet. Run it back.'"></h1>
+<div class="card"><h2 th:text="${a.points} + ' points, ' + ${a.percent} + '%'"></h2><p th:text="${a.right} + ' correct, ' + ${a.wrong} + ' wrong, ' + ${a.skipped} + ' skipped, ' + ${a.secs} + ' seconds'"></p><p th:if="${practice}">Practice run: not saved, no negative marking.</p></div>
+<div class="card" th:each="r : ${review}"><h3 th:text="(${r.ok()} ? '✅ ' : '❌ ') + ${r.text()}"></h3><p th:text="'Your answer: ' + ${r.yours()} + '. Correct: ' + ${r.answer()}"></p><p th:text="${r.why()}"></p></div>
+<div class="row noprint"><a class="btn hot" href="/">Retry or pick another</a><button onclick="print()">Save as PDF</button></div>
+</main><script src="/fx.js"></script></body></html>
